@@ -18,7 +18,6 @@ A study of whether a 102-class flower classifier can unlearn every class but one
 | 🧠 **Five CNNs** | Built and trained from scratch |
 | 🧹 **Five unlearning methods** | Gradient ascent, fine-tuning, SCRUB, SalUn, UNSIR |
 | ⚖️ **Fair comparison** | Against a model trained only on the target |
-| 💾 **Resumable runs** | Checkpoints saved while training |
 
 ## 🔄 How it works
 
