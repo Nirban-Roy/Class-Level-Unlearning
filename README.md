@@ -23,6 +23,7 @@ A study of whether a 102-class flower classifier can unlearn every class but one
 ## 🔄 How it works
 
 ```mermaid
+%%{init: {"layout": "dagre"}}%%
 flowchart LR
     A(["Oxford 102 Flowers"]):::input --> B["Train on 102 classes"]:::process
     B --> C["Unlearn 101 classes"]:::process
